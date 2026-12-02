@@ -1,0 +1,15 @@
+paths:
+  raw: data/raw
+  lake: data/lake
+  warehouse: data/warehouse/retail.duckdb
+
+generator:
+  seed: 42
+  start_date: "2026-10-01"
+  days: 14
+  customers: 800
+  products: 120
+  orders_per_day: 400
+
+quality:
+  fail_on_critical: true
